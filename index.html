@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101522">
+  <meta name="description" content="Allsports — catálogo público de aplicações Android.">
+  <title>Allsports — Aplicações Android</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="./"><img src="assets/logo.svg" alt=""><span>all<strong>sports</strong></span></a>
+    <nav id="nav"><a href="#inicio">Início</a><a href="#aplicacoes">Aplicações</a><a href="#sobre">Sobre</a></nav>
+    <a class="header-link" href="#aplicacoes">Explorar APKs <span>↗</span></a>
+    <button class="menu" id="menu" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  </header>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <div class="eyebrow"><i></i> CATÁLOGO DE APLICAÇÕES ANDROID</div>
+        <h1>As aplicações que procuras.<br><em>Num só lugar.</em></h1>
+        <p>Descobre aplicações Android de várias categorias. Consulta os detalhes e encontra os respetivos downloads de forma simples.</p>
+        <a class="button" href="#aplicacoes">Explorar aplicações <span>→</span></a>
+        <small class="note">✓ Acesso público · Sem necessidade de conta</small>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="glow"></div><div class="phone back"><div class="tiles"><b>♫</b><b>✦</b><b>◈</b><b>⌁</b></div></div>
+        <div class="phone front"><div class="camera"></div><div class="mini-brand">ALLSPORTS</div><div class="phone-title">Descobre<br>algo novo.</div><div class="fake-search">⌕ &nbsp; Pesquisar apps</div><div class="mini-icons"><b>✦</b><b>◈</b><b>♫</b></div><small>APPS PARA O TEU ANDROID</small></div>
+        <div class="float top">✦ &nbsp; Novas descobertas</div><div class="float bottom">✓ &nbsp; Downloads públicos</div>
+      </div>
+    </section>
+    <section class="catalog" id="aplicacoes">
+      <div class="section-head"><div><div class="eyebrow">CATÁLOGO</div><h2>Explora as aplicações</h2><p>Pesquisa por nome ou escolhe uma categoria.</p></div><span id="count" class="count">A carregar...</span></div>
+      <label class="search">⌕ <input id="search" type="search" placeholder="Pesquisar aplicações..." autocomplete="off"></label>
+      <div class="filters" id="filters"><button class="chip active" data-cat="Todas">Todas</button></div>
+      <div class="apps" id="apps" aria-live="polite"><div class="empty"><b>▦</b><h3>A preparar o catálogo</h3><p>As primeiras aplicações serão apresentadas aqui.</p></div></div>
+    </section>
+    <section class="about" id="sobre"><img src="assets/logo.svg" alt="" width="52" height="52"><div><div class="eyebrow">SOBRE O ALLSPORTS</div><h2>Um catálogo simples.<br><em>Feito para descobrir.</em></h2><p>O Allsports é um catálogo público de aplicações Android, criado para organizar informações úteis e facilitar o acesso aos ficheiros disponibilizados.</p></div><div class="about-points"><p><b>01</b><span><strong>Acesso aberto</strong><small>Sem conta obrigatória.</small></span></p><p><b>02</b><span><strong>Várias categorias</strong><small>Apps organizadas para encontrar facilmente.</small></span></p><p><b>03</b><span><strong>Informação clara</strong><small>Versão, tamanho e detalhes de cada APK.</small></span></p></div></section>
+  </main>
+  <footer><a class="brand" href="./"><img src="assets/logo.svg" alt=""><span>all<strong>sports</strong></span></a><p>Aplicações Android, num só lugar.</p><small>© <span id="year"></span> Allsports</small></footer>
+</body>
+</html>
